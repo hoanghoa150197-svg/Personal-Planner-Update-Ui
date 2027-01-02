@@ -1,0 +1,3 @@
+# V2.24 — Unified Calendar
+
+Dùng chung plannedTasksInRange của V2.23; công việc lá có start hoặc due, chưa có block hiện hành. Khoảng ngày bao gồm hai đầu, thiếu một đầu thì sử dụng đầu còn lại. Không lấy công việc không có ngày. Calendar lọc theo phạm vi, loại hiển thị và hoàn thành; bộ lọc không sửa dữ liệu. Năm có chỉ báo; tháng có tối đa hai dự kiến và nút xem thêm; tuần tối đa ba; ngày hiển thị đầy đủ. Timeline không có dự kiến. Checkbox và xếp giờ gọi chung logic V2.23 với ngày của ô lịch thay vì ngày Daily. Thẻ tên mở chi tiết gốc. Tổng phạm vi chỉ cộng mỗi ID một lần. Không tạo block giả, không đổi khóa lưu trữ, APP_ID, schema hoặc cấu hình đồng bộ.
